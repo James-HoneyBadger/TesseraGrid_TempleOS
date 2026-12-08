@@ -14,4 +14,8 @@ Use P to run or pause, N to step, M to change modes and Q to exit. See [controls
 
 Compiled and tested natively in TempleOS 5.03 on December 8, 2026. The screenshot shows the running Conway simulation.
 
-Developed by James Temple. A Honey Badger Universe LLC project, hosted on my personal GitHub. MIT license.
+## Ownership and hosting
+
+Developed by James Temple. This is a [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC) project hosted under the James-HoneyBadger personal GitHub account as an exception to the usual separation of LLC and personal repositories. Personal hosting does not change project ownership. The upstream TesseraGrid project remains in the LLC organization.
+
+MIT license.
