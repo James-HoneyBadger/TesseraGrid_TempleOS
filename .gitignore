@@ -1,0 +1,4 @@
+build/
+*.iso
+*.o
+.DS_Store
