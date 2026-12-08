@@ -125,10 +125,10 @@ U0 TGStep()
         sum=0;
         for (dy=-1;dy<=1;dy++)
           for (dx=-1;dx<=1;dx++) {
-            if (!dx && !dy) continue;
+            if (!dx && !dy) goto tg_skip;
             if (tg_mode==TG_HEX && dy) {
-              if ((y&1) && dx==-1) continue;
-              if (!(y&1) && dx==1) continue;
+              if ((y&1) && dx==-1) goto tg_skip;
+              if (!(y&1) && dx==1) goto tg_skip;
             }
             k=TGGet(x+dx,y+dy);
             if (k==1) ones++;
@@ -137,6 +137,8 @@ U0 TGStep()
             if (tg_mode==TG_WIRE || tg_mode==TG_BRAIN ||
                 tg_mode==TG_GENERATIONS) n+=(k==1);
             else n+=(k!=0);
+tg_skip:
+            ;
           }
         v=0;
         switch (tg_mode) {
